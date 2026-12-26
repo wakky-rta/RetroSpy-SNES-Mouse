@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<skin name="SNES Mouse Mono 480x200 v5 (9x)" author="zoggins (original), modified 2026-12-23" type="snes">
+  <background name="Default" image="background.png" />
+  <stick xname="mouse_direction_x" yname="mouse_direction_y" image="direction.png" width="16" height="16" x="352" y="92" xrange="50" yrange="50" />
+  <stick xname="mouse_magnitude_x" yname="mouse_magnitude_y" image="amount.png" width="16" height="16" x="352" y="92" xrange="450" yrange="450" />
+  <stick xname="mouse_center_x" yname="mouse_center_y" image="face.png" width="480" height="200" x="0" y="0" xrange="0" yrange="0" />
+  <stick xname="mouse_center_x" yname="mouse_center_y" image="pressed.png" width="62" height="100" x="56" y="50" xrange="0" yrange="0" visname="x" />
+  <stick xname="mouse_center_x" yname="mouse_center_y" image="pressed.png" width="62" height="100" x="140" y="50" xrange="0" yrange="0" visname="a" />
+</skin>
