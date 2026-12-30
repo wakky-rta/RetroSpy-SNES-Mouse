@@ -36,6 +36,11 @@ SFCマウスの左右クリック、移動方向、移動量を表示する Retr
 
 原作の作者 zoggins のクレジットと変更日（2026年12月23日）は XML に記載しています。[上流の GPL v3](LICENSE) を同梱しています。
 
+## 免責事項
+
+- 本プロジェクトの成果物は現状のまま提供されます。ご自身の責任でご利用ください。利用により生じたいかなる損害や不利益についても、法令で認められる範囲で、作者は一切の責任を負わず、補償も行いません。
+- 十分なテストを行っていないため、不具合が残っている可能性があります。不具合をご報告いただいても、返信・調査・修正などの対応ができない場合があります。
+
 ---
 
 # English
@@ -75,3 +80,8 @@ If the skin is missing, check the input source, the search path and whether all 
 - **Movement calculation.** RetroSpy v6.11's [SNES reader](https://github.com/retrospy/RetroSpy/blob/v6.11/RetroSpyX/Readers/SuperNESandNES.cs#L332-L349) divides each mouse axis by 127. [SignalTool](https://github.com/retrospy/RetroSpy/blob/v6.11/RetroSpyX/Readers/SignalTool.cs#L90-L128) takes the median of the last three samples on each axis, normalizes nonzero direction to unit length and limits the magnitude vector to a length of 1. Both vectors are zero at rest.
 
 The XML credits the original author, zoggins, and records the modification date of December 23, 2026. The [upstream GPL v3](LICENSE) is included.
+
+## Disclaimer
+
+- This project is provided “as is”. Use it at your own risk. To the extent permitted by applicable law, the author accepts no liability and provides no compensation for any damage, loss or other adverse consequences arising from its use.
+- Testing has been limited, and bugs may remain. The author may be unable to respond to bug reports, investigate issues or provide fixes.
